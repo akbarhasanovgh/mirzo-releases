@@ -1,25 +1,25 @@
 # Mirzo
 
-**Oʻzbek, rus va ingliz tillarida tezkor ovozli yozish, tarjima, grammatika va uchrashuv qaydlari (Windows & macOS).**  
-*Fast Uzbek, Russian & English desktop voice dictation, live translation, grammar polish, and meeting notes for Windows 10/11 and macOS 12+.*
+**Oʻzbek, rus va ingliz tillarida tezkor ovozli yozish, video/podkast transkripsiya, tarjima, grammatika va uchrashuv qaydlari (Windows & macOS).**  
+*Fast Uzbek, Russian & English desktop voice dictation, long-form video/podcast transcription, live translation, smart grammar refinement, and meeting notes for Windows 10/11 and macOS 12+.*
 
 ---
 
-## Yuklab olish · Download
+## Yuklab olish · Download (`v1.1.0`)
 
 ### Windows (10 / 11 x64)
 
 | Paket / Package | Tavsif / Description | Havola / Direct Link |
 | :--- | :--- | :--- |
-| **Mirzo Setup (Recommended)** | Standart Windows oʻrnatuvchi · Start menyu va ish stoli yorligʻi | **[Mirzo-Setup.exe](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-Setup.exe)** (`95.8 MB`) |
-| **Mirzo Portable** | Oʻrnatmasdan darhol ishga tushirish (USB / bir martalik fayl) | **[Mirzo-Portable.exe](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-Portable.exe)** (`85.9 MB`) |
+| **Mirzo Setup (Recommended)** | Standart Windows oʻrnatuvchi · Start menyu va ish stoli yorligʻi | **[Mirzo-Setup.exe](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-Setup.exe)** (`117.2 MB`) |
+| **Mirzo Portable** | Oʻrnatmasdan darhol ishga tushirish (USB / bir martalik fayl) | **[Mirzo-Portable.exe](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-Portable.exe)** (`106.0 MB`) |
 
 ### macOS (12 Monterey+)
 
 | Paket / Package | Tavsif / Description | Havola / Direct Link |
 | :--- | :--- | :--- |
 | **Apple Silicon — M1/M2/M3/M4 (Recommended)** | macOS `.dmg` oʻrnatuvchi (`arm64`) | **[Mirzo-macOS-arm64.dmg](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-macOS-arm64.dmg)** (`115.7 MB`) |
-| **Apple Silicon — Portable `.zip`** | Siqilgan `Mirzo.app` arxivi (`arm64`) | **[Mirzo-macOS-arm64.zip](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-macOS-arm64.zip)** (`110.9 MB`) |
+| **Apple Silicon — Portable `.zip`** | Siqilgan `Mirzo.app` arxivi (`arm64`) | **[Mirzo-macOS-arm64.zip](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-macOS-arm64.zip)** (`111.0 MB`) |
 | **Intel Mac** | macOS `.dmg` oʻrnatuvchi (`x64`) | **[Mirzo-macOS-x64.dmg](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-macOS-x64.dmg)** (`121.3 MB`) |
 | **Intel Mac — Portable `.zip`** | Siqilgan `Mirzo.app` arxivi (`x64`) | **[Mirzo-macOS-x64.zip](https://github.com/akbarhasanovgh/mirzo-releases/releases/latest/download/Mirzo-macOS-x64.zip)** (`116.5 MB`) |
 
@@ -29,12 +29,13 @@
 
 ## Asosiy imkoniyatlar · Key Features
 
-- **Tezkor ovozli yozish (`Right Alt` / `Right ⌥`)** — istalgan ilovada (Telegram, Word, brauzer, kod muharriri) gapiring, toza matn darhol joylanadi.
+- **Tezkor ovozli yozish (`Right Alt` / `Right ⌥` yoki `Alt + Z`)** — istalgan ilovada (Telegram, Word, brauzer, kod muharriri) gapiring, toza matn darhol joylanadi.
+- **Video va Podkast transkripsiya (`Video`)** — 2–3 soatlik oʻzbekcha/ruscha/inglizcha video yoki YouTube/Telegram havolalarini spikerlarga ajratib, aniq boʻlimlar, karaoke sinxronizatsiya, virusli lavha kesish va savol-javob bilan transkripsiya qiling.
 - **Jonli tarjima (`Tarjima`)** — oʻzbekcha gapiring → inglizcha yoki ruscha yoziladi (`→ EN`, `→ RU`, `→ UZ`).
-- **Grammatika tuzatish (`Alt + G` / `⌥G`)** — belgilangan matndagi imlo, tinish belgilari va `oʻ / gʻ / ʼ` xatolarini uslubni buzmasdan tuzatadi.
+- **Aqlli grammatika va soʻz tuzatish (`Alt + G` / `⌥G`)** — imlo, `oʻ / gʻ / ʼ` va noqulay soʻzlarni `Mening uslubim` asosida tabiiy, sunʼiy shablonlarsiz sayqallaydi.
 - **Mening uslubim (`Alt + S` / `⌥S`)** — shaxsiy Telegram blogingiz uslubida matnni qayta yozadi.
 - **Uchrashuv qaydlari (`Ctrl + Alt + N` / `⌃⌥N`)** — jonli transkript, spikerlarni ajratish, AI xulosa va savol-javob.
-- **Qaydlar va Lugʻat** — shaxsiy atamalar, tezkor iboralar, audio/video subtitrlar (`.srt` / `.vtt`).
+- **Qaydlar, Lugʻat, Almashtirishlar va Ovozli shablonlar** — shaxsiy atamalar, qoʻshimchali almashtirishlar, `{date}`/`{time}`/`{clipboard}` shablonlari va subtitrlar (`.srt` / `.vtt`).
 
 ---
 
